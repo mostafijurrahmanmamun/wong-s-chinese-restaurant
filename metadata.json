@@ -1,0 +1,6 @@
+{
+  "name": "Wong's Chinese Restaurant",
+  "description": "A high-fidelity standalone website for Wong's Chinese Restaurant, a beloved local institution in Willows, California.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

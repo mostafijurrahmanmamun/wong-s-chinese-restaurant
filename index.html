@@ -1,0 +1,2007 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>Wong's | Chinese Restaurant - Willows, CA</title>
+    <meta name="description" content="Homestyle Chinese-American cooking, Willows' favorite since forever. Known for massive portions, great prices, and cozy dine-in. Conveniently located right off I-5 in Willows, California." />
+    <meta name="keywords" content="Wongs Chinese Restaurant, Willows CA, Chinese food Willows, Willows restaurant, I-5 Chinese food, takeout Willows, delivery Willows, ginger lamb, shrimp chow mein, BBQ pork" />
+    <meta name="author" content="Wong's Chinese Restaurant" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wong's | Chinese Restaurant - Willows, CA" />
+    <meta property="og:description" content="Homestyle Chinese-American kitchen. Huge portions, great prices, and friendly service." />
+    <meta property="og:url" content="https://wongs-willows.com" />
+    <meta property="og:image" content="/src/assets/images/wongs_hero_feast_1780179724364.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+    <!-- Elegant Traditional Custom CSS -->
+    <style>
+      :root {
+        --bg-color: #121212;
+        --bg-color-alt: #1a1a1a;
+        --panel-bg: #222222;
+        --accent-amber: #c8832a;
+        --accent-amber-light: #e0ac5d;
+        --highlight-red: #9b2335;
+        --highlight-red-light: #c13a4f;
+        --text-cream: #f5efe6;
+        --text-cream-muted: #bdae99;
+        --border-color: #332d25;
+        
+        --font-heading: 'Noto Serif', serif;
+        --font-body: 'Lato', sans-serif;
+        
+        --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.4);
+        --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.5);
+        --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.6);
+      }
+
+      /* Global Reset & Base Styling */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-cream);
+        font-family: var(--font-body);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+        font-weight: 700;
+        color: var(--text-cream);
+        letter-spacing: 0.03em;
+      }
+
+      a {
+        color: var(--accent-amber);
+        text-decoration: none;
+        transition: color 0.3s ease, border-color 0.3s ease;
+      }
+
+      a:hover {
+        color: var(--accent-amber-light);
+      }
+
+      button, .btn {
+        cursor: pointer;
+        font-family: var(--font-body);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        border: none;
+        outline: none;
+      }
+
+      /* Subtle premium diagonal silk pattern overlay */
+      .bg-texture {
+        position: relative;
+      }
+      .bg-texture::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background-image: repeating-linear-gradient(45deg, rgba(200, 131, 42, 0.012) 0px, rgba(200, 131, 42, 0.012) 2px, transparent 2px, transparent 10px);
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      /* Traditional Chinese Lattice Frame Pattern Accent */
+      .lattice-border {
+        position: relative;
+        padding: 20px;
+        border: 1px solid var(--border-color);
+      }
+      .lattice-border::before {
+        content: "";
+        position: absolute;
+        top: 4px; left: 4px; right: 4px; bottom: 4px;
+        border: 1px dashed rgba(200, 131, 42, 0.25);
+        pointer-events: none;
+      }
+
+      /* Container Utility */
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* Animation keyframes */
+      @keyframes floatAnimation {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+        100% { transform: translateY(0px); }
+      }
+
+      @keyframes swingAnimation {
+        0% { transform: rotate(-3deg); }
+        50% { transform: rotate(3deg); }
+        100% { transform: rotate(-3deg); }
+      }
+
+      @keyframes pulseGlow {
+        0% { box-shadow: 0 0 0 0 rgba(200, 131, 42, 0.6); }
+        70% { box-shadow: 0 0 0 15px rgba(200, 131, 42, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(200, 131, 42, 0); }
+      }
+
+      @keyframes pulseRedGlow {
+        0% { filter: drop-shadow(0 0 2px rgba(155, 35, 53, 0.5)); }
+        50% { filter: drop-shadow(0 0 12px rgba(155, 35, 53, 0.9)); }
+        100% { filter: drop-shadow(0 0 2px rgba(155, 35, 53, 0.5)); }
+      }
+
+      /* Scroll reveal classes */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Header / Navigation */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: background-color 0.4s ease, border-color 0.4s ease, backdrop-filter 0.4s ease;
+        border-bottom: 1px solid transparent;
+      }
+
+      header.scrolled {
+        background-color: rgba(18, 18, 18, 0.95);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .nav-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 24px;
+        max-width: 1300px;
+        margin: 0 auto;
+      }
+
+      .logo-link {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--text-cream);
+        font-family: var(--font-heading);
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        z-index: 1001;
+      }
+
+      .logo-link:hover {
+        color: var(--accent-amber);
+      }
+
+      .logo-svg {
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        transition: transform 0.3s ease;
+      }
+      
+      .logo-link:hover .logo-svg {
+        transform: scale(1.05) rotate(3deg);
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        list-style: none;
+      }
+
+      .nav-item a {
+        color: var(--text-cream-muted);
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        position: relative;
+        padding: 8px 0;
+      }
+
+      .nav-item a::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--accent-amber);
+        transition: width 0.3s ease;
+      }
+
+      .nav-item a:hover,
+      .nav-item a.active {
+        color: var(--text-cream);
+      }
+
+      .nav-item a:hover::after,
+      .nav-item a.active::after {
+        width: 100%;
+      }
+
+      .nav-cta {
+        padding: 10px 20px;
+        background-color: transparent;
+        color: var(--accent-amber);
+        border: 1px solid var(--accent-amber);
+        font-size: 12px;
+        border-radius: 2px;
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+      }
+
+      .nav-cta:hover {
+        background-color: var(--accent-amber);
+        color: #121212;
+        box-shadow: 0 4px 12px rgba(200, 131, 42, 0.2);
+      }
+
+      /* Mobile Navigation Toggle */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 24px;
+        height: 18px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 1001;
+      }
+
+      .hamburger span {
+        width: 100%;
+        height: 2px;
+        background-color: var(--text-cream);
+        border-radius: 4px;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .hamburger.open span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+      }
+
+      .hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .hamburger.open span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+      }
+
+      /* Hero Section */
+      #hero {
+        position: relative;
+        min-height: 95vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        /* Dynamic URL referencing the generated culinary masterpiece image */
+        background-image: linear-gradient(to bottom, rgba(18, 18, 18, 0.6) 0%, rgba(18, 18, 18, 0.95) 90%), url('/src/assets/images/wongs_hero_feast_1780179724364.png');
+        padding-top: 100px;
+        padding-bottom: 60px;
+        text-align: center;
+      }
+
+      /* Overlay lantern - sway effect */
+      .decorative-lantern {
+        position: absolute;
+        top: 110px;
+        right: 8%;
+        z-index: 10;
+        pointer-events: none;
+        display: block;
+      }
+
+      .lantern-anchor {
+        animation: swingAnimation 6s ease-in-out infinite;
+        transform-origin: top center;
+        filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.5));
+      }
+
+      .lantern-svg {
+        animation: pulseRedGlow 3s ease-in-out infinite;
+      }
+
+      .hero-content {
+        max-width: 800px;
+        z-index: 5;
+        padding: 0 16px;
+      }
+
+      .badge-row {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+        background-color: rgba(155, 35, 53, 0.15);
+        border: 1px solid rgba(155, 35, 53, 0.6);
+        padding: 6px 18px;
+        border-radius: 30px;
+        backdrop-filter: blur(4px);
+      }
+
+      .badge-dot {
+        width: 5px;
+        height: 5px;
+        background-color: var(--accent-amber);
+        border-radius: 50%;
+      }
+
+      .badge-text {
+        font-family: var(--font-body);
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--text-cream);
+      }
+
+      .hero-title {
+        font-size: 64px;
+        line-height: 1.1;
+        margin-bottom: 16px;
+        font-family: var(--font-heading);
+        font-weight: 700;
+        color: var(--text-cream);
+        text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+      }
+
+      .hero-title span {
+        color: var(--accent-amber);
+      }
+
+      .hero-tagline {
+        font-family: var(--font-heading);
+        font-size: 24px;
+        margin-bottom: 32px;
+        color: var(--text-cream-muted);
+        font-style: italic;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+      }
+
+      .hero-meta-grid {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--text-cream);
+        background-color: rgba(18, 18, 18, 0.8);
+        padding: 10px 20px;
+        border-radius: 2px;
+        border: 1px solid var(--border-color);
+      }
+
+      .meta-icon {
+        color: var(--accent-amber);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .meta-bold {
+        color: var(--accent-amber);
+      }
+
+      .cta-group {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary {
+        background-color: var(--highlight-red);
+        color: var(--text-cream);
+        border: 1px solid var(--highlight-red);
+        padding: 16px 36px;
+        font-size: 14px;
+        font-weight: 700;
+        border-radius: 2px;
+        box-shadow: var(--shadow-md);
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--highlight-red-light);
+        border-color: var(--highlight-red-light);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(155, 35, 53, 0.4);
+      }
+
+      .btn-secondary {
+        background-color: rgba(18, 18, 18, 0.7);
+        color: var(--accent-amber);
+        border: 1px solid var(--accent-amber);
+        padding: 16px 36px;
+        font-size: 14px;
+        font-weight: 700;
+        border-radius: 2px;
+        box-shadow: var(--shadow-md);
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .btn-secondary:hover {
+        background-color: var(--accent-amber);
+        color: #121212;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(200, 131, 42, 0.3);
+      }
+
+      /* Section Common Styling */
+      section {
+        padding: 100px 0;
+        position: relative;
+      }
+
+      .section-alt {
+        background-color: var(--bg-color-alt);
+      }
+
+      .section-header {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 60px auto;
+      }
+
+      .section-header h2 {
+        font-size: 40px;
+        margin-bottom: 12px;
+        position: relative;
+        display: inline-block;
+        padding-bottom: 16px;
+      }
+
+      .section-header h2::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 3px;
+        background-color: var(--accent-amber);
+      }
+
+      .section-header p {
+        color: var(--text-cream-muted);
+        font-size: 16px;
+      }
+
+      /* About Section */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .about-tagline {
+        font-size: 20px;
+        font-family: var(--font-heading);
+        color: var(--accent-amber);
+        margin-bottom: 20px;
+        font-style: italic;
+      }
+
+      .about-text p {
+        margin-bottom: 20px;
+        color: var(--text-cream-muted);
+        font-size: 16px;
+        line-height: 1.8;
+      }
+
+      .about-stats {
+        display: flex;
+        gap: 32px;
+        margin-top: 32px;
+      }
+
+      .stat-card {
+        border-right: 1px solid var(--border-color);
+        padding-right: 32px;
+      }
+
+      .stat-card:last-child {
+        border-right: none;
+      }
+
+      .stat-num {
+        font-size: 36px;
+        font-weight: 700;
+        color: var(--accent-amber);
+        font-family: var(--font-heading);
+        line-height: 1.2;
+      }
+
+      .stat-label {
+        font-size: 12px;
+        text-transform: uppercase;
+        color: var(--text-cream-muted);
+        letter-spacing: 0.1em;
+      }
+
+      .about-visual {
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+
+      .frame-wrapper {
+        position: relative;
+        padding: 16px;
+        border: 1px solid var(--border-color);
+        width: 100%;
+        background-color: rgba(18, 18, 18, 0.5);
+      }
+
+      .frame-wrapper::before {
+        content: "";
+        position: absolute;
+        width: 24px;
+        height: 24px;
+        border-top: 2px solid var(--accent-amber);
+        border-left: 2px solid var(--accent-amber);
+        top: 0;
+        left: 0;
+      }
+
+      .frame-wrapper::after {
+        content: "";
+        position: absolute;
+        width: 24px;
+        height: 24px;
+        border-bottom: 2px solid var(--accent-amber);
+        border-right: 2px solid var(--accent-amber);
+        bottom: 0;
+        right: 0;
+      }
+
+      .about-img {
+        width: 100%;
+        height: auto;
+        display: block;
+        box-shadow: var(--shadow-lg);
+        transition: transform 0.5s ease;
+      }
+
+      .frame-wrapper:hover .about-img {
+        transform: scale(1.02);
+      }
+
+      /* Menu Section Styling */
+      .menu-tabs {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 48px;
+        flex-wrap: wrap;
+      }
+
+      .menu-tab-btn {
+        background-color: var(--panel-bg);
+        color: var(--text-cream-muted);
+        border: 1px solid var(--border-color);
+        padding: 10px 18px;
+        font-size: 13px;
+        font-weight: 700;
+        border-radius: 4px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: all 0.25s ease;
+      }
+
+      .menu-tab-btn:hover,
+      .menu-tab-btn.active {
+        background-color: var(--accent-amber);
+        color: #121212;
+        border-color: var(--accent-amber);
+        box-shadow: 0 4px 10px rgba(200, 131, 42, 0.2);
+      }
+
+      .menu-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 36px 48px;
+        transition: opacity 0.3s ease;
+      }
+
+      .menu-category-section {
+        display: none;
+      }
+
+      .menu-category-section.active {
+        display: block;
+        animation: fadeIn 0.4s ease forwards;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .menu-item-card {
+        padding: 20px;
+        border: 1px solid transparent;
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        background-color: rgba(34, 34, 34, 0.15);
+        border-radius: 4px;
+      }
+
+      .menu-item-card:hover {
+        background-color: rgba(34, 34, 34, 0.5);
+        border: 1px solid var(--accent-amber);
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-md);
+      }
+
+      .menu-item-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+
+      .menu-item-name {
+        font-family: var(--font-heading);
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-cream);
+        transition: color 0.3s ease;
+      }
+
+      .menu-item-card:hover .menu-item-name {
+        color: var(--accent-amber);
+      }
+
+      .menu-item-leader {
+        flex-grow: 1;
+        border-bottom: 1px dotted rgba(189, 174, 153, 0.3);
+        margin: 0 4px;
+      }
+
+      .menu-item-price {
+        font-family: var(--font-heading);
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--accent-amber);
+        transition: transform 0.3s ease;
+      }
+
+      .menu-item-card:hover .menu-item-price {
+        transform: scale(1.05);
+      }
+
+      .menu-item-description {
+        font-size: 14px;
+        color: var(--text-cream-muted);
+        line-height: 1.5;
+      }
+
+      .special-tag {
+        font-family: var(--font-body);
+        font-size: 10px;
+        background-color: var(--highlight-red);
+        color: #fff;
+        padding: 2px 6px;
+        border-radius: 2px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-weight: 700;
+        margin-left: 8px;
+        display: inline-block;
+        vertical-align: middle;
+      }
+
+      /* Reviews Section */
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+      }
+
+      .review-card {
+        background-color: var(--panel-bg);
+        padding: 40px 32px;
+        border-radius: 4px;
+        border: 1px solid var(--border-color);
+        box-shadow: var(--shadow-sm);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: all 0.3s ease;
+      }
+
+      .review-card:hover {
+        border-color: var(--accent-amber);
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .stars {
+        color: var(--accent-amber);
+        display: flex;
+        gap: 4px;
+        margin-bottom: 20px;
+      }
+
+      .review-text {
+        color: var(--text-cream-muted);
+        font-size: 15px;
+        line-height: 1.7;
+        font-style: italic;
+        margin-bottom: 24px;
+        flex-grow: 1;
+      }
+
+      .reviewer-name {
+        font-family: var(--font-heading);
+        font-weight: 700;
+        font-size: 16px;
+        color: var(--text-cream);
+        position: relative;
+        padding-left: 36px;
+      }
+
+      .reviewer-name::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 24px;
+        height: 2px;
+        background-color: var(--accent-amber);
+      }
+
+      .reviewer-tag {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--text-cream-muted);
+        margin-top: 4px;
+        padding-left: 36px;
+      }
+
+      /* Hours & Location Section */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 60px;
+        align-items: stretch;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 24px 0;
+      }
+
+      .hours-card {
+        background-color: var(--panel-bg);
+        border: 1px solid var(--border-color);
+        padding: 36px;
+        border-radius: 4px;
+        box-shadow: var(--shadow-sm);
+        margin-bottom: 32px;
+      }
+
+      .hours-title {
+        font-size: 22px;
+        margin-bottom: 24px;
+        color: var(--accent-amber);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .hours-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .hours-table tr {
+        border-bottom: 1px solid rgba(189, 174, 153, 0.1);
+      }
+
+      .hours-table tr:last-child {
+        border-bottom: none;
+      }
+
+      .hours-table td {
+        padding: 12px 0;
+        font-size: 15px;
+      }
+
+      .hours-day {
+        font-weight: 700;
+        color: var(--text-cream);
+      }
+
+      .hours-time {
+        text-align: right;
+        color: var(--text-cream-muted);
+      }
+
+      .hours-time.closed {
+        color: var(--highlight-red-light);
+        font-weight: 700;
+      }
+
+      .quick-contact-card {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .contact-card-item {
+        background-color: rgba(34, 34, 34, 0.4);
+        border: 1px solid var(--border-color);
+        padding: 20px 24px;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        transition: border-color 0.3s ease;
+      }
+
+      .contact-card-item:hover {
+        border-color: var(--accent-amber);
+      }
+
+      .contact-card-icon {
+        color: var(--accent-amber);
+        background-color: rgba(200, 131, 42, 0.1);
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .contact-card-label {
+        font-size: 12px;
+        text-transform: uppercase;
+        color: var(--text-cream-muted);
+        letter-spacing: 0.05em;
+        margin-bottom: 4px;
+      }
+
+      .contact-card-value {
+        font-family: var(--font-heading);
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-cream);
+      }
+
+      .contact-card-value a {
+        color: var(--text-cream);
+      }
+      .contact-card-value a:hover {
+        color: var(--accent-amber);
+      }
+
+      .map-wrapper {
+        border: 1px solid var(--border-color);
+        padding: 12px;
+        background-color: var(--panel-bg);
+        border-radius: 4px;
+        position: relative;
+        min-height: 450px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .map-iframe {
+        width: 100%;
+        flex-grow: 1;
+        min-height: 400px;
+        border: none;
+        display: block;
+        filter: invert(90%) hue-rotate(180deg) contrast(110%);
+        border-radius: 2px;
+      }
+
+      .map-overlay-tip {
+        position: absolute;
+        bottom: 24px;
+        left: 24px;
+        right: 24px;
+        background-color: rgba(18, 18, 18, 0.9);
+        border: 1px solid var(--border-color);
+        padding: 12px 18px;
+        border-radius: 2px;
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(4px);
+      }
+
+      .map-actions-btn {
+        background-color: var(--accent-amber);
+        color: #121212;
+        font-weight: 700;
+        font-size: 11px;
+        text-transform: uppercase;
+        padding: 6px 12px;
+        border-radius: 2px;
+      }
+
+      .map-actions-btn:hover {
+        background-color: #fff;
+        color: #121212;
+      }
+
+      /* Footer Section */
+      footer {
+        background-color: #0c0c0c;
+        border-top: 1px solid var(--border-color);
+        padding: 80px 0 40px 0;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 48px;
+        margin-bottom: 60px;
+      }
+
+      .footer-brand {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .footer-brand .logo-link {
+        font-size: 24px;
+      }
+
+      .footer-desc {
+        color: var(--text-cream-muted);
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 320px;
+      }
+
+      .footer-col h4 {
+        font-size: 16px;
+        text-transform: uppercase;
+        color: var(--accent-amber);
+        margin-bottom: 24px;
+        letter-spacing: 0.08em;
+      }
+
+      .footer-links {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .footer-links a {
+        color: var(--text-cream-muted);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .footer-links a:hover {
+        color: var(--accent-amber);
+        padding-left: 4px;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(189, 174, 153, 0.08);
+        padding-top: 32px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 13px;
+        color: var(--text-cream-muted);
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      /* Mobile Call To Order Floating Button */
+      .floating-call-btn {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: var(--highlight-red);
+        color: var(--text-cream);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        z-index: 999;
+        cursor: pointer;
+        animation: pulseRedGlow 3s infinite, floatAnimation 4s ease-in-out infinite;
+        transition: transform 0.2s ease, background-color 0.2s ease;
+      }
+
+      .floating-call-btn:hover {
+        background-color: var(--accent-amber);
+        transform: scale(1.05);
+      }
+
+      .floating-call-btn svg {
+        width: 26px;
+        height: 26px;
+        stroke: currentColor;
+        stroke-width: 2.5;
+        fill: none;
+      }
+
+      /* Mobile Overlay Menu */
+      .mobile-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(18, 18, 18, 0.98);
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        transform: translateY(-100%);
+        transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .mobile-menu.open {
+        transform: translateY(0);
+      }
+
+      .mobile-nav-list {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        list-style: none;
+      }
+
+      .mobile-nav-item a {
+        font-family: var(--font-heading);
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--text-cream-muted);
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+
+      .mobile-nav-item a:hover,
+      .mobile-nav-item a.active {
+        color: var(--accent-amber);
+      }
+
+      /* Responsiveness Adapters */
+      @media (max-width: 1024px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .reviews-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-menu, .nav-cta {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+        .hero-title {
+          font-size: 42px;
+        }
+        .hero-tagline {
+          font-size: 18px;
+        }
+        .menu-grid {
+          grid-template-columns: 1fr;
+        }
+        .reviews-grid {
+          grid-template-columns: 1fr;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .hero-meta-grid {
+          gap: 16px;
+        }
+        section {
+          padding: 60px 0;
+        }
+        .section-header h2 {
+          font-size: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-texture">
+
+    <!-- Header & Navigation -->
+    <header id="header">
+      <div class="nav-container">
+        <a href="#hero" class="logo-link" id="nav-logo">
+          <svg viewBox="0 0 100 100" class="logo-svg" width="46" height="46" id="logo-graphic">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--accent-amber)" stroke-width="2.5"></circle>
+            <circle cx="50" cy="50" r="41" fill="none" stroke="var(--accent-amber)" stroke-width="0.75" stroke-dasharray="2 2"></circle>
+            <path d="M 28,34 L 39,66 L 50,42 L 61,66 L 72,34" fill="none" stroke="var(--accent-amber)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M 45,22 C 48,24 52,24 55,22" fill="none" stroke="var(--accent-amber)" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M 43,76 C 47,78 53,78 57,76" fill="none" stroke="var(--accent-amber)" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          WONG'S
+        </a>
+
+        <!-- Desktop Navigation Items -->
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="#hero" class="active">Home</a></li>
+          <li class="nav-item"><a href="#about">About</a></li>
+          <li class="nav-item"><a href="#menu">Menu</a></li>
+          <li class="nav-item"><a href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a href="#contact">Hours &amp; Location</a></li>
+        </ul>
+
+        <a href="tel:+15309344344" class="btn nav-cta">Call (530) 934-4344</a>
+
+        <!-- Mobile Hamburg Menu Trigger -->
+        <button class="hamburger" aria-label="Toggle navigation" id="hamburger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Full Screen Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu-overlay">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item"><a href="#hero" onclick="toggleMobileMenu()">Home</a></li>
+        <li class="mobile-nav-item"><a href="#about" onclick="toggleMobileMenu()">About</a></li>
+        <li class="mobile-nav-item"><a href="#menu" onclick="toggleMobileMenu()">Menu</a></li>
+        <li class="mobile-nav-item"><a href="#reviews" onclick="toggleMobileMenu()">Reviews</a></li>
+        <li class="mobile-nav-item"><a href="#contact" onclick="toggleMobileMenu()">Hours &amp; Location</a></li>
+      </ul>
+      <a href="tel:+15309344344" class="btn btn-primary" style="margin-top: 10px;" onclick="toggleMobileMenu()">
+        Order Takeout &amp; Delivery
+      </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <!-- Decorative swaying red lantern in vector format -->
+      <div class="decorative-lantern">
+        <div class="lantern-anchor">
+          <svg width="60" height="150" viewBox="0 0 60 150" fill="none" xmlns="http://www.w3.org/2000/svg" class="lantern-svg">
+            <!-- Brass Hanging Chain -->
+            <line x1="30" y1="0" x2="30" y2="40" stroke="var(--accent-amber)" stroke-width="2"></line>
+            
+            <!-- Brass Cap Top -->
+            <path d="M 18,40 L 42,40 C 44,40 44,44 42,46 L 18,46 C 16,46 16,40 18,40 Z" fill="var(--accent-amber)"></path>
+            
+            <!-- Lantern Body (Red silk stretch) -->
+            <path d="M 19,46 C 10,50 6,65 6,75 C 6,85 10,100 19,104 L 41,104 C 50,100 54,85 54,75 C 54,65 50,50 41,46 Z" fill="var(--highlight-red)" stroke="var(--accent-amber)" stroke-width="1.5"></path>
+            
+            <!-- Inner Golden Ribs -->
+            <path d="M 30,46 C 24,55 21,65 21,75 C 21,85 24,95 30,104" fill="none" stroke="var(--accent-amber)" stroke-width="1" stroke-dasharray="2 2"></path>
+            <path d="M 30,46 C 36,55 39,65 39,75 C 39,85 36,95 30,104" fill="none" stroke="var(--accent-amber)" stroke-width="1" stroke-dasharray="2 2"></path>
+            
+            <!-- Chinese emblem in gold (福 Fú for Good Fortune) -->
+            <circle cx="30" cy="75" r="10" fill="transparent" stroke="var(--accent-amber)" stroke-width="1.5"></circle>
+            <!-- Symbolic central golden strokes representing Fú -->
+            <path d="M 27,71 H 33 M 30,71 V 79 M 27,75 H 33 M 28,79 H 32" stroke="var(--accent-amber)" stroke-width="1.5" stroke-linecap="round"></path>
+
+            <!-- Brass Cap Bottom -->
+            <path d="M 21,104 C 21,104 22,110 30,110 C 38,110 39,104 39,104 Z" fill="var(--accent-amber)"></path>
+            
+            <!-- Hanging Ring -->
+            <circle cx="30" cy="116" r="6" fill="none" stroke="var(--accent-amber)" stroke-width="2"></circle>
+            
+            <!-- Crimson & Gold Draping Tassels -->
+            <line x1="30" y1="122" x2="30" y2="150" stroke="var(--accent-amber)" stroke-width="2.5"></line>
+            <line x1="28" y1="122" x2="28" y2="148" stroke="var(--highlight-red)" stroke-width="2.5"></line>
+            <line x1="32" y1="122" x2="32" y2="148" stroke="var(--highlight-red)" stroke-width="2.5"></line>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="badge-row">
+          <span class="badge-dot"></span>
+          <span class="badge-text">Dine-In</span>
+          <span class="badge-dot"></span>
+          <span class="badge-text">Takeout</span>
+          <span class="badge-dot"></span>
+          <span class="badge-text">Delivery</span>
+          <span class="badge-dot"></span>
+        </div>
+        
+        <h1 class="hero-title">Wong's | <span>Chinese Restaurant</span></h1>
+        
+        <p class="hero-tagline">"Homestyle Chinese, Willows' Favorite Since Forever"</p>
+        
+        <div class="hero-meta-grid">
+          <div class="meta-item">
+            <div class="meta-icon">
+              <!-- Star icon -->
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+              </svg>
+            </div>
+            <span><span class="meta-bold">4.0 Stars</span> (231+ Google Reviews)</span>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-icon">
+              <!-- Clock icon -->
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <span>Open: <span class="meta-bold">Tue-Sun 11:00 AM – 9:00 PM</span></span>
+          </div>
+        </div>
+
+        <div class="cta-group">
+          <a href="tel:+15309344344" class="btn btn-primary" id="cta-order-phone">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="flex-shrink:0;">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+            </svg>
+            Order By Phone
+          </a>
+          <a href="#menu" class="btn btn-secondary">Explore Our Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Text column -->
+          <div class="about-text reveal" id="about-content-left">
+            <p class="about-tagline">A Willows Institution &amp; Road Traveler Oasis</p>
+            <h2 style="font-size: 36px; margin-bottom: 24px; font-family: var(--font-heading);">
+              Serving Generous Portions, Heartfelt Flavors
+            </h2>
+            <p>
+              Since our doors first opened, Wong's Chinese Restaurant has stood as a beloved anchor in the heart of Willows, California. Nestled conveniently right off Interstate 5, we have earned a legendary reputation amongst both locals and road travelers as the ultimate destination for comforting, high-quality, and deeply satisfying Chinese-American fare.
+            </p>
+            <p>
+              Our culinary philosophy is simple: we believe food should be a warm embrace. That is why we commit to using fresh, quality ingredients in every single wok toss. From our famous, tenderly slow-roasted BBQ Pork to our succulent Sizzling Ginger Lamb, every dish is prepared in our pristine, cozy, and family-friendly kitchen and served in portions so generous, they are legendary.
+            </p>
+            <p>
+              Whether you are pulling off the interstate looking for a refreshing, peaceful dine-in break in our quiet dining room, or ordering a massive box of hot takeout to share with loved ones at home, Wong's welcomes you like family with open arms and the best prices in Glenn County.
+            </p>
+            
+            <div class="about-stats">
+              <div class="stat-card">
+                <p class="stat-num">100%</p>
+                <p class="stat-label">Homestyle Cooking</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-num">Giant</p>
+                <p class="stat-label">Portion Sizes</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-num">I-5</p>
+                <p class="stat-label">Favorite Pitstop</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Culinary Visual -->
+          <div class="about-visual reveal" id="about-content-right">
+            <div class="frame-wrapper">
+              <img src="/src/assets/images/wongs_cozy_interior_1780179748890.png" alt="Wong's Warm Cozy Dining Room" class="about-img" referrerPolicy="no-referrer" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Exquisite Menu</h2>
+          <p>Hand-crafted traditional Chinese-American recipes built on bold wok-seared flavors and legendary high quality.</p>
+        </div>
+
+        <!-- Menu Categories Navigation -->
+        <div class="menu-tabs reveal">
+          <button class="menu-tab-btn active" onclick="switchCategory('all')">All Categories</button>
+          <button class="menu-tab-btn" onclick="switchCategory('apps')">Appetizers</button>
+          <button class="menu-tab-btn" onclick="switchCategory('soups')">Soups</button>
+          <button class="menu-tab-btn" onclick="switchCategory('ricenoodles')">Chow Mein &amp; Rice</button>
+          <button class="menu-tab-btn" onclick="switchCategory('roasted')">BBQ &amp; Roasted</button>
+          <button class="menu-tab-btn" onclick="switchCategory('beeflamb')">Beef &amp; Lamb</button>
+          <button class="menu-tab-btn" onclick="switchCategory('chicken')">Poultry</button>
+          <button class="menu-tab-btn" onclick="switchCategory('seafood')">Seafood</button>
+          <button class="menu-tab-btn" onclick="switchCategory('veggie')">Vegetable</button>
+          <button class="menu-tab-btn" onclick="switchCategory('combos')">Combo Plates</button>
+        </div>
+
+        <!-- Menu Grid Container -->
+        <div class="menu-container reveal">
+          <!-- Appetizers -->
+          <div class="menu-category-section active" id="menu-apps">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Appetizers
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">House Crispy Egg Rolls <span style="font-family: var(--font-body); font-weight: normal; font-size: 14px; color: var(--text-cream-muted)">(2 pcs)</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$4.95</span>
+                </div>
+                <p class="menu-item-description">Crisp gold rolls loaded with hand-chopped farm fresh vegetables and slow-simmered minced savory pork.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Crab Rangoon <span style="font-family: var(--font-body); font-weight: normal; font-size: 14px; color: var(--text-cream-muted)">(6 pcs)</span> <span class="special-tag">Popular</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$7.95</span>
+                </div>
+                <p class="menu-item-description">Delicate wonton shells fried to a crisp snap, packed with rich cream cheese, scallions, and pure sweet crab.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">BBQ Pork Slices</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$8.95</span>
+                </div>
+                <p class="menu-item-description">Succulent house-marinated roast pork shoulder, roasted inside our specialty ovens, sweet soy-five spice glaze.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Pan-Fried Pork Potstickers <span style="font-family: var(--font-body); font-weight: normal; font-size: 14px; color: var(--text-cream-muted)">(6 pcs)</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$8.50</span>
+                </div>
+                <p class="menu-item-description">Hand-pressed dumplings stuffed with fragrant pork sausage and garden chives; seared flat until bottom is crispy golden.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soups -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-soups">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Comforting Soups
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Classic Wonton Soup</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$4.50</span>
+                </div>
+                <p class="menu-item-description">Housemade pork dumplings floating in a rich, deeply golden clarified chicken stock infused with green scallions.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Hot &amp; Sour Soup <span class="special-tag">Spicy</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$4.50</span>
+                </div>
+                <p class="menu-item-description">A robust, savory, white-pepper broth thickened with shredded organic tofu, wood ear mushrooms, and soft egg ribbons.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Golden Egg Drop Soup</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$4.25</span>
+                </div>
+                <p class="menu-item-description">A warming, delicate chicken broth gracefully marbled with ribbons of velvety whipped farm fresh eggs.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chow Mein & Rice -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-ricenoodles">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Fried Rice &amp; Chow Mein
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Shrimp Chow Mein <span class="special-tag">Willows' Best</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$13.95</span>
+                </div>
+                <p class="menu-item-description">Tender stir-fried noodles loaded with plump, juicy ocean shrimp, fresh crisp bean sprouts, shredded cabbage, carrots, and sweet green scallions. Served in massive portions!</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Wong's Combo Fried Rice</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$12.95</span>
+                </div>
+                <p class="menu-item-description">Fluffy Jasmine rice stir-fried in a blazing wok with chunks of BBQ pork, chicken, shrimp, green onions, and golden scrambled egg.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">House Combo Chow Mein</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$12.95</span>
+                </div>
+                <p class="menu-item-description">Soft wheat noodles tossed with wok-seared beef flank steak, tender chicken tenderloin, sweet shredded pork, and fresh celery.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- BBQ & Roasted -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-roasted">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              BBQ &amp; Roasted Specialties
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Signature House BBQ Pork Chest <span class="special-tag">Highly Requested</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$14.50</span>
+                </div>
+                <p class="menu-item-description">Mountainous platter of our famous sweet glazed, slow-carved roast pork. Glazed in golden honey syrup and fresh spices.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Crispy Roasted Five-Spice Half Chicken</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$15.50</span>
+                </div>
+                <p class="menu-item-description">Juicy bone-in young chicken cured with a heritage five-spice rub, roasted until the skin is glass-shatter crisp, served with specialized ginger oil.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Beef & Lamb -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-beeflamb">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Beef &amp; Lamb
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Sizzling Ginger Lamb</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$17.50</span>
+                </div>
+                <p class="menu-item-description">Gently sliced leg of lamb sautéed inside a raging, smoking wok with heavy shaved ginger roots, long white scallions, sweet yellow onions, and thick savory oyster sauce.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Broccoli Beef <span class="special-tag">Classic</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$14.95</span>
+                </div>
+                <p class="menu-item-description">Tender velvet-marinated beef flank steak tossed with brilliant green crisp garden broccoli florets in our heavy dark garlic sauce.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Mongolian Pepper Beef</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$15.50</span>
+                </div>
+                <p class="menu-item-description">Quickly seared prime beef glazed with a sweet, dark hoisin soy glaze, wok-tossed with bundles of fresh green scallion stalks.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Poultry -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-chicken">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Wok-Tossed Poultry
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Signature Orange Chicken</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$13.95</span>
+                </div>
+                <p class="menu-item-description">Lightly battered crispy chicken nuggets glided through our fragrant, reduced sweet citrus-peel sauce with whole red chilies.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Crispy Sweet &amp; Sour Chicken</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$13.50</span>
+                </div>
+                <p class="menu-item-description">Perfectly fried chicken tender pieces bedded with red and green bell peppers, pineapple chunks, and sweet glazed red cherry sauce.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Fiery Kung Pao Chicken <span class="special-tag">Spicy</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$13.95</span>
+                </div>
+                <p class="menu-item-description">Diced chicken sautéed alongside fire-roasted dried chili peppers, crunchy scorched peanuts, celery cubes, and fresh red bell peppers.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seafood -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-seafood">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Gourmet Seafood
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Gourmet Walnut Glazed Shrimp <span class="special-tag">Upscale</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$16.95</span>
+                </div>
+                <p class="menu-item-description">Jumbo ocean prawns dipped in tempura, fried till crisp, and gently tossed in a silky coconut-honey glaze. Hand-garnished with home-caramelized walnuts.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Szechuan Garlic-Chili Shrimp <span class="special-tag">Spicy</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$15.95</span>
+                </div>
+                <p class="menu-item-description">Succulent, snapping prawns tossed with sliced water chestnuts, bell peppers, and white onions in a heavy Szechuan garlic chili reduction.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vegetable -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-veggie">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Fresh Vegetable Mains
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Wong's Mapo Tofu <span class="special-tag">Spicy</span></span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$11.95</span>
+                </div>
+                <p class="menu-item-description">Pristine white tofu cubes braised with ground wild chili-bean paste, soy-salted Szechuan peppercorns, and freshly minced garlic stalks.</p>
+              </div>
+              <div class="menu-item-card">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Garlic Snap Fried Green Beans</span>
+                  <span class="menu-item-leader"></span>
+                  <span class="menu-item-price">$11.50</span>
+                </div>
+                <p class="menu-item-description">Tender-crisp string beans scorched flat at high heat inside the dry wok, tossed with crushed garlic, soy sauce, and sesame oil.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Combo Plates -->
+          <div class="menu-category-section active" style="margin-top: 40px;" id="menu-combos">
+            <h3 style="color: var(--accent-amber); font-size: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px;">
+              Popular Combo Plates (Massive Portions!)
+            </h3>
+            <div class="menu-grid">
+              <div class="menu-item-card" style="border: 1px solid rgba(155, 35, 53, 0.4); background-color: rgba(155, 35, 53, 0.05);">
+                <div class="menu-item-header">
+                  <span class="menu-item-name" style="color: var(--accent-amber-light);">Super combo Plate A</span>
+                  <span class="menu-item-leader" style="border-bottom: 1px dotted rgba(155, 35, 53, 0.3);"></span>
+                  <span class="menu-item-price">$14.95</span>
+                </div>
+                <p class="menu-item-description">A mountain of Orange Chicken, classic Broccoli Beef, highly requested Pork Fried Rice, and a crispy House Egg Roll. The ultimate local favorite!</p>
+              </div>
+              <div class="menu-item-card" style="border: 1px solid rgba(155, 35, 53, 0.4); background-color: rgba(155, 35, 53, 0.05);">
+                <div class="menu-item-header">
+                  <span class="menu-item-name" style="color: var(--accent-amber-light);">Feast Combo Plate B</span>
+                  <span class="menu-item-leader" style="border-bottom: 1px dotted rgba(155, 35, 53, 0.3);"></span>
+                  <span class="menu-item-price">$15.95</span>
+                </div>
+                <p class="menu-item-description">The perfect traveler's choice: Fresh Shrimp Chow Mein, crispy Sweet &amp; Sour Chicken, Pork Fried Rice, and two crispy crab rangoons.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Local Tributes</h2>
+          <p>Read actual guest sentiments detailing our gargantuan portions, cozy charm, and stellar roadside hospitality.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Card 1 -->
+          <div class="review-card reveal">
+            <div>
+              <div class="stars">
+                <!-- 5 Stars SVG -->
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-text">
+                "The absolute best stop along I-5! We were driving from Portland to San Francisco and pulled into Willows feeling completely exhausted. Wong's was a total dream. The portions are humongous—one order of Shrimp Chow Mein could easily feed three people. Fast, friendly service, great prices, and a beautiful, clean dining room!"
+              </p>
+            </div>
+            <div>
+              <p class="reviewer-name">Sarah M.</p>
+              <p class="reviewer-tag">Portland, OR (Road Traveler)</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="review-card reveal">
+            <div>
+              <div class="stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-text">
+                "Wong's is a Willows institution! The food is always piping hot, fresh, and unbelievably affordable. The staff is warm and welcomes you like family. If you're looking for comforting, homestyle Chinese-American, look no further. The slow-roasted BBQ Pork and Sizzling Ginger Lamb are flawless."
+              </p>
+            </div>
+            <div>
+              <p class="reviewer-name">David K.</p>
+              <p class="reviewer-tag">Willows, CA (Local Resident)</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="review-card reveal">
+            <div>
+              <div class="stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-text">
+                "Such a peaceful, clean place to eat. The staff was extremely fast and the food was incredibly delicious. We love the local cozy feel and the great prices. Easily the best Chinese restaurant in Glenn County. We'll be stopping here on every single trip up north!"
+              </p>
+            </div>
+            <div>
+              <p class="reviewer-name">Taylor R.</p>
+              <p class="reviewer-tag">Sacramento, CA (Regular Guest)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Location Section -->
+    <section id="contact" class="bg-texture">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Find &amp; Reach Us</h2>
+          <p>Join us at our tranquil dine-in room, or call to arrange swift takeout and delivery.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Col: Timetable & Links -->
+          <div class="contact-info reveal" id="contact-details">
+            <div class="hours-card">
+              <h3 class="hours-title">
+                <!-- Clock graphic -->
+                <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="display:inline; vertical-align:middle;">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2"></path>
+                </svg>
+                Weekly Schedule
+              </h3>
+              <table class="hours-table">
+                <tr>
+                  <td class="hours-day">Tuesday – Sunday</td>
+                  <td class="hours-time">11:00 AM – 9:00 PM</td>
+                </tr>
+                <tr>
+                  <td class="hours-day">Monday</td>
+                  <td class="hours-time closed">Closed</td>
+                </tr>
+              </table>
+              <p style="margin-top: 18px; font-size: 13px; color: var(--text-cream-muted); font-style: italic; line-height: 1.4;">
+                *Note: Last order taken at 8:45 PM. Dine-in seating remains comfortable and sanitized throughout the week.
+              </p>
+            </div>
+
+            <div class="quick-contact-card">
+              <div class="contact-card-item">
+                <div class="contact-card-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-card-label">Dial To Order</div>
+                  <div class="contact-card-value"><a href="tel:+15309344344" id="call-link-large">(530) 934-4344</a></div>
+                </div>
+              </div>
+
+              <div class="contact-card-item">
+                <div class="contact-card-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-card-label">Our Address</div>
+                  <div class="contact-card-value">
+                    <a href="https://maps.google.com/?q=Wongs%20Chinese%20Restaurant%20456%20N%20Humboldt%20Ave%20Willows%20CA%2095988" target="_blank" rel="noopener noreferrer">
+                      456 N Humboldt Ave, Willows, CA
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Col: Map Embed Frame -->
+          <div class="map-wrapper reveal" id="map-showcase-container">
+            <iframe class="map-iframe" src="https://maps.google.com/maps?q=Wongs%20Chinese%20Restaurant%20456%20N%20Humboldt%20Ave%20Willows%20CA%2095988&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" aria-label="Wong's Restaurant, Willows CA location on map"></iframe>
+            <div class="map-overlay-tip">
+              <div>
+                <strong style="color: var(--accent-amber);">Right off I-5 (Exit 603)</strong>
+                <span style="display:block; font-size: 11px; color: var(--text-cream-muted);">Perfect rest stop for road travelers!</span>
+              </div>
+              <a href="https://maps.google.com/?q=Wongs%20Chinese%20Restaurant%20456%20N%20Humboldt%20Ave%20Willows%20CA%2095988" target="_blank" rel="noopener noreferrer" class="btn map-actions-btn">Direct Link</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container text-texture">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div class="footer-brand">
+            <a href="#hero" class="logo-link">
+              <svg viewBox="0 0 100 100" width="38" height="38">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="var(--accent-amber)" stroke-width="3"></circle>
+                <path d="M 28,34 L 39,66 L 50,42 L 61,66 L 72,34" fill="none" stroke="var(--accent-amber)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              Wong's | Chinese
+            </a>
+            <p class="footer-desc">
+              Willows' beloved homestyle culinary institution, celebrated since our opening day for monumental portion sizes, cozy atmosphere, and stellar service right along the interstate.
+            </p>
+          </div>
+
+          <!-- Sitemap -->
+          <div class="footer-col" style="padding-left: 20px;">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#hero">Home Base</a></li>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="#menu">Popular Menu</a></li>
+              <li><a href="#reviews">Guest Tributes</a></li>
+              <li><a href="#contact">Hours &amp; Location</a></li>
+            </ul>
+          </div>
+
+          <!-- Quick contact footer -->
+          <div class="footer-col">
+            <h4>Reach Us Directly</h4>
+            <p style="color: var(--text-cream-muted); font-size: 14px; margin-bottom: 8px;">Wong's Chinese Restaurant</p>
+            <p style="color: var(--text-cream-muted); font-size: 14px; margin-bottom: 8px;">456 N Humboldt Ave, Willows, CA 95988</p>
+            <p style="color: var(--accent-amber); font-weight: 700; font-size: 15px; margin-top: 12px;">Call: (530) 934-4344</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Wong's | Chinese Restaurant. All Rights Reserved. Willows, CA. Beautifully hand-crafted for the Glenn County community.</p>
+          <p style="color: var(--accent-amber);">Dine-In • Takeout • Delivery</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating responsive order phone button at bottom right (mobile & desktop fallback) -->
+    <a href="tel:+15309344344" class="floating-call-btn" id="floating-call" aria-label="Call Wong's Restaurant to order">
+      <svg viewBox="0 0 24 24">
+        <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+      </svg>
+    </a>
+
+    <!-- Lightweight Vanilla JS Script for Interactivity -->
+    <script>
+      // Sticky header scroll behavior & active link mapping
+      window.addEventListener('scroll', () => {
+        const header = document.getElementById('header');
+        if (window.scrollY > 40) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+        
+        // Active link tracking
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-item a');
+        let currentSectionId = 'hero';
+        
+        sections.forEach(sec => {
+          const secTop = sec.offsetTop - 120;
+          if (window.scrollY >= secTop) {
+            currentSectionId = sec.getAttribute('id');
+          }
+        });
+        
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${currentSectionId}`) {
+            link.classList.add('active');
+          }
+        });
+
+        // Hide floating button when matching hero triggers fully
+        const floatingBtn = document.getElementById('floating-call');
+        if (window.scrollY < 200) {
+          floatingBtn.style.opacity = '0.3';
+          floatingBtn.style.pointerEvents = 'none';
+          floatingBtn.style.transform = 'scale(0.8)';
+        } else {
+          floatingBtn.style.opacity = '1';
+          floatingBtn.style.pointerEvents = 'auto';
+          floatingBtn.style.transform = 'scale(1)';
+        }
+      });
+
+      // Mobile navbar toggler
+      const hamburger = document.getElementById('hamburger-menu');
+      const mobileNavOverlay = document.getElementById('mobile-menu-overlay');
+      
+      hamburger.addEventListener('click', () => {
+        toggleMobileMenu();
+      });
+
+      function toggleMobileMenu() {
+        hamburger.classList.toggle('open');
+        mobileNavOverlay.classList.toggle('open');
+        if (mobileNavOverlay.classList.contains('open')) {
+          document.body.style.overflow = 'hidden';
+        } else {
+          document.body.style.overflow = 'auto';
+        }
+      }
+
+      // Dynamic Menu Filtering Tabs
+      function switchCategory(categoryId) {
+        // Toggle tab highlights
+        const buttons = document.querySelectorAll('.menu-tab-btn');
+        buttons.forEach(btn => {
+          btn.classList.remove('active');
+        });
+        
+        // Find click sender and apply style
+        const eventSender = event ? event.target : null;
+        if (eventSender && eventSender.classList.contains('menu-tab-btn')) {
+          eventSender.classList.add('active');
+        }
+
+        // Filter sections in DOM
+        const menuSections = document.querySelectorAll('.menu-category-section');
+        menuSections.forEach(section => {
+          section.style.opacity = '0';
+          setTimeout(() => {
+            if (categoryId === 'all') {
+              section.classList.add('active');
+              section.style.display = 'block';
+              section.style.opacity = '1';
+            } else {
+              const mappedId = getCategorySectionMapping(categoryId);
+              if (section.id === mappedId) {
+                section.classList.add('active');
+                section.style.display = 'block';
+                section.style.opacity = '1';
+              } else {
+                section.classList.remove('active');
+                section.style.display = 'none';
+              }
+            }
+          }, 150);
+        });
+      }
+
+      function getCategorySectionMapping(tabCategory) {
+        switch (tabCategory) {
+          case 'apps': return 'menu-apps';
+          case 'soups': return 'menu-soups';
+          case 'ricenoodles': return 'menu-ricenoodles';
+          case 'roasted': return 'menu-roasted';
+          case 'beeflamb': return 'menu-beeflamb';
+          case 'chicken': return 'menu-chicken';
+          case 'seafood': return 'menu-seafood';
+          case 'veggie': return 'menu-veggie';
+          case 'combos': return 'menu-combos';
+          default: return '';
+        }
+      }
+
+      // Smooth scroll triggers and page initialization
+      document.addEventListener('DOMContentLoaded', () => {
+        // Run initial trigger to ensure layout looks pristine
+        window.dispatchEvent(new Event('scroll'));
+
+        // Scroll reveals with high-performance IntersectionObserver
+        const viewReveals = document.querySelectorAll('.reveal');
+        const observerConfig = {
+          root: null,
+          threshold: 0.08,
+          rootMargin: '0px 0px -40px 0px'
+        };
+
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, observerConfig);
+
+        viewReveals.forEach(el => {
+          revealObserver.observe(el);
+        });
+      });
+    </script>
+  </body>
+</html>

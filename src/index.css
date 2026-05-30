@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Lato", sans-serif;
+  
+  --color-amber-gold: #c8832a;
+  --color-deep-charcoal: #1a1a1a;
+  --color-crimson-red: #9b2335;
+  --color-brand-cream: #f5efe6;
+}
+
+/* Custom scrollbar and ambient styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8832a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b07225;
+}
+
+/* Scroll Fade Animations */
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  visibility: hidden;
+}
+
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+}
+
+/* Floating lantern animation */
+@keyframes sway {
+  0% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+  100% { transform: rotate(-3deg); }
+}
+
+.lantern-sway {
+  animation: sway 6s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+/* Classic Oriental Lattice Background Pattern */
+.lattice-pattern {
+  background-image: radial-gradient(#c8832a 0.5px, transparent 0.5px), radial-gradient(#c8832a 0.5px, #1a1a1a 0.5px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  opacity: 0.03;
+}
